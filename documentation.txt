@@ -1,0 +1,2 @@
+run this project by filename.java
+make sure jdk should be installed and path should be set
